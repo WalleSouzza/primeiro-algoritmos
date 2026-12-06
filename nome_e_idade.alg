@@ -1,4 +1,4 @@
-algoritmo "Lista1.NomeIdade.001"
+algoritmo "nome_e_idade"
 var
    nome: caractere
    Idade: Inteiro

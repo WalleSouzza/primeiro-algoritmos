@@ -1,4 +1,4 @@
-algoritmo "semnome"
+algoritmo "quatro_operacoes"
 var
    p, s, t: inteiro
    sex: real

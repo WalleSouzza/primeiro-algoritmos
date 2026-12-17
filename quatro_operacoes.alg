@@ -1,3 +1,4 @@
+
 algoritmo "quatro_operacoes"
 var
    p, s, t: inteiro

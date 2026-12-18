@@ -1,3 +1,4 @@
+
 algoritmo "GBparaMBbinario.alg"
 var
    GB, MB: REAL

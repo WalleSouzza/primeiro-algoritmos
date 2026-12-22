@@ -1,3 +1,4 @@
+
 algoritmo "pareimpar"
 var
    numero: inteiro

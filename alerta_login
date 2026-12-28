@@ -1,0 +1,20 @@
+algoritmo "AlertaLogin"
+var
+   login1, login2, media: real
+inicio
+   escreva ("Quantos logins falharam no dia 1? ")
+   leia (login1)
+   escreva ("Quantos Logins falharam no dia 2? ")
+   leia (login2)
+   media <- (login1 + login2) / 2
+   se media >= 10 entao
+      escreval ("=== ALERTA MÁXIMO ===")
+   senao
+      se media >= 3 entao
+         escreval ("=== SUSPEITO ===")
+      senao
+         escreval ("=== ACESSO NORMAL ===")
+      fimse
+   fimse
+
+fimalgoritmo

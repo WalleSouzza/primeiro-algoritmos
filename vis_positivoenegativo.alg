@@ -1,3 +1,4 @@
+
 algoritmo "positivoenegativo"
 var
    numero: inteiro
